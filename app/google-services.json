@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "404458139466",
+    "project_id": "ejemplologin-4ae9b",
+    "storage_bucket": "ejemplologin-4ae9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404458139466:android:d43d28589244bc5c175bb3",
+        "android_client_info": {
+          "package_name": "navarez.katia.practicaautenticacionnavarezk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaEo8DZoNt8f90z0Sv9X1nU2_PTcndw8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404458139466:android:d54b635669da02aa175bb3",
+        "android_client_info": {
+          "package_name": "navarez.katia.practicaautenticacionnavarezka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaEo8DZoNt8f90z0Sv9X1nU2_PTcndw8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
