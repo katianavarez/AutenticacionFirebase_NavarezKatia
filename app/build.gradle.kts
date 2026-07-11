@@ -39,6 +39,8 @@ android {
 dependencies {
     implementation(platform("com.google.firebase:firebase-bom:34.15.0"))
     implementation("com.google.firebase:firebase-auth")
+    implementation(libs.firebase.firestore)
+    implementation(libs.coil)
 
     implementation(libs.androidx.navigation.compose)
 
